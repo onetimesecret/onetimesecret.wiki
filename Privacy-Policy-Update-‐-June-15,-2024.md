@@ -6,6 +6,8 @@ _As our user base has grown and evolved, so have their expectations and needs, w
 
 _-Delano_
 
+https://onetimesecret.com/info/privacy
+
 ---
 
 ## Summary
